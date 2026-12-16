@@ -59,9 +59,34 @@ Three classification algorithms were developed and evaluated:
 
 Gradient Boosting was provisionally selected based on its strongest F1-score, ROC-AUC and PR-AUC.
 
+
 ## Power BI Dashboard
 
-The dashboard contains four analytical pages:
+The interactive Power BI report is organised into four pages:
+
+1. **Executive Overview** – Overall churn KPIs and key customer churn patterns.
+2. **Customer Segmentation** – Customer profiles and churn behaviour across different segments.
+3. **Churn Prediction** – Machine learning predictions and customer churn risk analysis.
+4. **Retention Strategy** – Business recommendations and targeted retention opportunities.
+
+### Dashboard Preview
+
+**1. Executive Overview**
+
+![Executive Overview](screenshots/01-executive-overview.png)
+
+**2. Customer Segmentation**
+
+![Customer Segmentation](screenshots/02-customer-segmentation.png)
+
+**3. Churn Prediction**
+
+![Churn Prediction](screenshots/03-churn-prediction.png)
+
+**4. Retention Strategy**
+
+![Retention Strategy](screenshots/04-retention-strategy.png)
+
 
 1. Executive Overview
 2. Customer Segmentation
