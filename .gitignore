@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Local database and temporary files
+*.sqlite
+*.db
+*.log
+*.tmp
+
+# Model files (upload selectively if required)
+# *.pkl
+# *.joblib
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
